@@ -1,0 +1,8 @@
+{
+  "name": "Stok Pakan Jumbo",
+  "description": "Aplikasi pengelolaan dan kalkulasi stok pakan jumbo berdasarkan jumlah bobbin Twist S and Twist Z dengan multiplier standar.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
